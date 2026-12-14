@@ -89,7 +89,7 @@ set(view, 'A6', 'Active assumptions');
 set(view, 'E6', 'Cohort economics');
 band(view, 'A6:B6'); band(view, 'E6:F6');
 for (let i = 0; i < fields.length; i++) {
-  set(view, 'A' + (i + 7), fields[i][0]);
+  set(view, 'A' + (i + 7), i === 5 ? 'Scenario refund rate' : fields[i][0]);
   const inputRow = i + 5;
   const refund = i === 5 ? '+INDEX(Inputs!D19:D21,F4,1)' : '';
   set(view, 'B' + (i + 7), '=INDEX(Inputs!B' + inputRow + ':C' + inputRow + ',1,B4)' + refund);
