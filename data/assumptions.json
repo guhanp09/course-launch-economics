@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-12-15",
+  "currency": "INR",
+  "target_margin": 0.20,
+  "base_case": "Base",
+  "options": [
+    {
+      "name": "Operations pilot",
+      "weeks": 6,
+      "price": 62000,
+      "reference_price": 62000,
+      "elasticity": 0.9,
+      "capacity": 55,
+      "minimum_retained": 38,
+      "refund_rate": 0.06,
+      "partner_share": 0.23,
+      "processing_rate": 0.024,
+      "delivery_per_retained": 9000,
+      "fixed_cost": 450000,
+      "channels": [
+        {"name": "Paid search", "budget": 300000, "cost_per_lead": 1200, "application_rate": 0.28, "qualification_rate": 0.70, "pay_rate": 0.32},
+        {"name": "Opt-in webinar", "budget": 130000, "cost_per_lead": 650, "application_rate": 0.30, "qualification_rate": 0.70, "pay_rate": 0.35},
+        {"name": "Partner referrals", "budget": 120000, "cost_per_lead": 800, "application_rate": 0.33, "qualification_rate": 0.75, "pay_rate": 0.36}
+      ]
+    },
+    {
+      "name": "Leadership certificate",
+      "weeks": 12,
+      "price": 98000,
+      "reference_price": 98000,
+      "elasticity": 1.2,
+      "capacity": 70,
+      "minimum_retained": 44,
+      "refund_rate": 0.07,
+      "partner_share": 0.26,
+      "processing_rate": 0.024,
+      "delivery_per_retained": 16000,
+      "fixed_cost": 850000,
+      "channels": [
+        {"name": "Paid search", "budget": 440000, "cost_per_lead": 1850, "application_rate": 0.30, "qualification_rate": 0.70, "pay_rate": 0.32},
+        {"name": "Opt-in webinar", "budget": 200000, "cost_per_lead": 1100, "application_rate": 0.29, "qualification_rate": 0.70, "pay_rate": 0.34},
+        {"name": "Partner referrals", "budget": 170000, "cost_per_lead": 1200, "application_rate": 0.31, "qualification_rate": 0.75, "pay_rate": 0.33}
+      ]
+    }
+  ],
+  "scenarios": [
+    {"name": "Downside", "lead_cost_multiplier": 1.20, "pay_multiplier": 0.85, "refund_change": 0.04},
+    {"name": "Base", "lead_cost_multiplier": 1.00, "pay_multiplier": 1.00, "refund_change": 0.00},
+    {"name": "Upside", "lead_cost_multiplier": 0.90, "pay_multiplier": 1.15, "refund_change": -0.02}
+  ],
+  "pilot_price_grid": [54000, 62000, 70000],
+  "pilot_pay_grid": [0.8, 0.9, 1.0, 1.1, 1.2]
+}
